@@ -6,6 +6,8 @@
 
 One complete classic banana cake recipe built on one pound each of flour, butter, sugar, eggs and very ripe bananas, with every amount in pounds and grams, mixing and baking steps with times and temperatures, two variation ideas and three fail-proof tips — written by a small TypeScript program for make.fun's "One Pound, One Perfect Banana Cake" bounty.
 
+Revision 2 weighs everything on a scale instead of cups, bakes in a 23x13 cm loaf tin, and closes with a custardy middle and toffee edges; its variations are Bananas Foster and a peanut-butter swirl.
+
 ## Run it
 
 ```sh
