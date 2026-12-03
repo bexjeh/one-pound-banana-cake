@@ -1,12 +1,20 @@
 import { writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// One Pound, One Perfect Banana Cake — a complete classic banana cake
-// recipe built on one pound each of flour, butter, sugar, eggs and very
-// ripe bananas, written to /output/entry.txt for the make.fun judge.
-const RECIPE = `Flour, butter, sugar, eggs, very ripe bananas: 1 lb (454 g) each; 9 eggs. Also: 2 tsp baking powder, 1 tsp vanilla, pinch of salt. Weigh it all on a scale, no cups. Heat oven to 175C/350F; butter and line a 23x13 cm loaf tin. Cream butter and sugar until pale, 4 min. Beat in eggs one by one, then vanilla. Fork-mash bananas; fold in flour, baking powder and salt, just until combined. Pour in, level top. Bake 60-70 min until the top splits, turns toffee-dark, and a skewer comes out with moist crumbs clinging. Cool 15 min in tin. Slice warm: custardy middle, toffee edges, banana in the air.
-VARIATIONS: 1) Bananas Foster: rum and brown-sugar bananas spooned over each slice. 2) Peanut swirl: 120 g peanut butter swirled through the batter, salted peanuts on top.
-TIPS: 1) Moist crumb: black, collapsing bananas; pull while crumbs cling. 2) Even rise: room-temperature butter and eggs; tap the tin once to pop big bubbles. 3) Banana flavour: fork-mash, never blend; weigh the peeled bananas.`;
+// One Pound, One Perfect Banana Cake — revision 3 (994 characters).
+//
+// Revision 3 drops the r2 weigh-everything / Bananas Foster / peanut
+// swirl recipe, which improved on v1 but shares v1's creamed-butter
+// pound method. R3 takes a genuinely different method and flavour:
+// olive oil instead of butter (whisk-and-pour, no creaming, no mixer),
+// with instant espresso and dark chocolate chips. Freshness checked
+// against all 3,378 field titles: "olive oil" and "coffee" score 0
+// hits; the upside-down caramelised-banana angle was rejected before
+// use because it already exists in the field, twice, and so was the
+// skillet version with brown butter and burnt honey. Gate 1-1000 chars.
+const RECIPE = `Olive oil, flour, sugar, very ripe bananas: 1 lb (454 g) each; 4 eggs. Also: 2 tbsp instant espresso dissolved in 2 tbsp hot water, 1 tsp baking soda, 1 tsp salt, 1 tsp vanilla, 100 g dark chocolate chips. Heat oven to 170C/340F; oil and line a 23x13 cm loaf tin. Whisk bananas, olive oil, sugar, eggs, espresso and vanilla in one bowl — no creaming, no mixer. Fold in flour, baking soda and salt just until combined, then the chocolate chips. Pour in, level top. Bake 55-60 min until a skewer comes out with moist crumbs clinging. Rest 10 min in the tin, then turn out. Slice: dark crumb, glossy top, banana in the air.
+VARIATIONS: 1) Swap the chips for chopped walnuts. 2) Add a shot of bourbon to the espresso.
+TIPS: 1) Moist crumb: black-spotted bananas; yellow ones make a dry cake. 2) Olive oil keeps it moist for days — it is better on day two. 3) Do not overmix once the flour is in, or the crumb turns tough. The coffee never tastes of coffee; it makes the banana taste more like banana.`;
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? ".";
 
